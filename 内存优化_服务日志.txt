@@ -1,0 +1,10 @@
+﻿=== 内存优化服务处理日志 08/17/2026 19:32:40 ===
+系统还原点创建失败: 由于以下错误，无法运行此命令: 由于禁用了该服务或没有启用与该服务关联的设备，无法启动该服务。
+已禁用服务: GlideXNearService (原启动类型: Automatic, 原状态: Running)
+已禁用服务: GlideXRemoteService (原启动类型: Automatic, 原状态: Running)
+已禁用服务: GlideXService (原启动类型: Automatic, 原状态: Running)
+已禁用服务: GlideXServiceExt (原启动类型: Automatic, 原状态: Running)
+已禁用服务: ROG Live Service (原启动类型: Automatic, 原状态: Running)
+已禁用服务: douyin_performance_service (原启动类型: Automatic, 原状态: Running)
+已禁用服务: DiagTrack (原启动类型: Automatic, 原状态: Running)
+=== 处理完成 ===
